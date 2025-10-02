@@ -27,4 +27,5 @@ Esta seção listará os principais projetos e desafios que foram ou serão dese
 ![Diagrama de Arquitetura AWS](images/diagrama_ec2_aws.png)
 
 ### Desafio 2: Criar S3, alterar políticas e fazer upload do website
-* **Acesso à paǵina:** [Website](https://github.com/Bootcamp-AWS-DIO/website-aws).
+* **Acesso ao repositório:** [Repositório](https://github.com/Bootcamp-AWS-DIO/website-aws).
+* **Acesso à página:** [Website](https://kellitissot.github.io/website-formacao-aws/).
